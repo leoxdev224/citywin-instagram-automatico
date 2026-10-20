@@ -6,8 +6,8 @@
     {"id": "faltan_madrugada", "hora": "02:30", "grupo": "faltan_30"},
     {"id": "activos_manana", "hora": "07:00", "grupo": "estamos_activos"},
     {"id": "bono_manana", "hora": "12:00", "grupo": "bono_manana"},
-    {"id": "activos_tarde", "hora": "16:30", "grupo": "estamos_activos"},
+    {"id": "activos_tarde", "hora": "16:30", "grupo": "estamos_activos", "desplazamiento_dias": 15},
     {"id": "bono_tarde", "hora": "20:00", "grupo": "bono_tarde"},
-    {"id": "faltan_noche", "hora": "21:30", "grupo": "faltan_30"}
+    {"id": "faltan_noche", "hora": "21:30", "grupo": "faltan_30", "desplazamiento_dias": 15}
   ]
 }

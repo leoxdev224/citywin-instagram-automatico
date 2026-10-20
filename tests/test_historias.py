@@ -1,5 +1,6 @@
 """Pruebas sin credenciales ni llamadas de red."""
 import io
+import copy
 import json
 import os
 from contextlib import redirect_stdout
@@ -24,7 +25,9 @@ class PlanTests(unittest.TestCase):
         plan = app.plan_del_dia(date(2026, 10, 31), self.horarios, self.catalogo)
         self.assertEqual([t.instante.strftime("%H:%M") for t in plan], ["01:00", "02:30", "07:00", "12:00", "16:30", "20:00", "21:30"])
         self.assertEqual([t.grupo for t in plan], ["bono_noche", "faltan_30", "estamos_activos", "bono_manana", "estamos_activos", "bono_tarde", "faltan_30"])
-        self.assertTrue(all("31" in t.archivo for t in plan))
+        for trabajo in plan:
+            dia = "15" if trabajo.slot in {"activos_tarde", "faltan_noche"} else "31"
+            self.assertEqual(trabajo.url, self.catalogo["grupos"][trabajo.grupo][dia]["url"])
         self.assertTrue(all(t.instante.utcoffset().total_seconds() == -10800 for t in plan))
 
     def test_31_dias_y_urls_originales(self):
@@ -38,6 +41,45 @@ class PlanTests(unittest.TestCase):
         self.assertIn("MAÑANAA", manana.archivo)
         self.assertIn("MA%C3%91ANAA", manana.url)
         self.assertEqual(sum(len(g) for g in self.catalogo["grupos"].values()), 186)
+
+    def test_segundas_publicaciones_desplazadas_y_vuelta_al_inicio(self):
+        casos = [(1, 16), (16, 31), (17, 1), (20, 4), (31, 15)]
+        for dia, segundo_dia in casos:
+            plan = {t.slot: t for t in app.plan_del_dia(date(2026, 10, dia), self.horarios, self.catalogo)}
+            for grupo, primera, segunda in (
+                ("estamos_activos", "activos_manana", "activos_tarde"),
+                ("faltan_30", "faltan_madrugada", "faltan_noche"),
+            ):
+                with self.subTest(dia=dia, grupo=grupo):
+                    self.assertEqual(plan[primera].url, self.catalogo["grupos"][grupo][str(dia)]["url"])
+                    self.assertEqual(plan[segunda].url, self.catalogo["grupos"][grupo][str(segundo_dia)]["url"])
+                    self.assertEqual(plan[primera].fecha, plan[segunda].fecha)
+
+    def test_rotacion_recorre_31_imagenes_sin_repetir_en_el_dia(self):
+        usadas = {"activos_tarde": set(), "faltan_noche": set()}
+        for dia in range(1, 32):
+            plan = {t.slot: t for t in app.plan_del_dia(date(2026, 10, dia), self.horarios, self.catalogo)}
+            self.assertNotEqual(plan["activos_manana"].url, plan["activos_tarde"].url)
+            self.assertNotEqual(plan["faltan_madrugada"].url, plan["faltan_noche"].url)
+            for slot in usadas:
+                usadas[slot].add(plan[slot].url)
+            self.assertTrue(all(t.grupo != "extra" for t in plan.values()))
+        self.assertEqual({slot: len(urls) for slot, urls in usadas.items()}, {"activos_tarde": 31, "faltan_noche": 31})
+
+    def test_febrero_usa_el_mismo_catalogo_de_31(self):
+        plan = {t.slot: t for t in app.plan_del_dia(date(2026, 2, 28), self.horarios, self.catalogo)}
+        self.assertEqual(plan["activos_manana"].url, self.catalogo["grupos"]["estamos_activos"]["28"]["url"])
+        self.assertEqual(plan["activos_tarde"].url, self.catalogo["grupos"]["estamos_activos"]["12"]["url"])
+
+    def test_rechaza_desplazamientos_invalidos(self):
+        for desplazamiento in (31, -31, 1.5, "15", True):
+            with self.subTest(desplazamiento=desplazamiento), tempfile.TemporaryDirectory() as carpeta:
+                h = copy.deepcopy(self.horarios)
+                h["publicaciones"][0]["desplazamiento_dias"] = desplazamiento
+                Path(carpeta, "horarios.json").write_text(json.dumps(h), encoding="utf-8")
+                Path(carpeta, "catalogo.json").write_text(json.dumps(self.catalogo), encoding="utf-8")
+                with self.assertRaisesRegex(ValueError, "desplazamiento_dias"):
+                    app.cargar_plan(Path(carpeta))
 
     def test_ventana_y_timezone(self):
         def pendientes(iso):
@@ -128,10 +170,10 @@ class PublicacionTests(unittest.TestCase):
         self.assertEqual(app.procesar(self.trabajo, self.registro, self.api), "fallida")
         self.api.publicar.assert_not_called()
 
-    def test_misma_imagen_dos_horarios(self):
+    def test_dos_horarios_del_mismo_grupo_publican_imagenes_distintas(self):
         h, c = app.cargar_plan()
         activos = [t for t in app.plan_del_dia(date(2026, 10, 21), h, c) if t.grupo == "estamos_activos"]
-        self.assertEqual(activos[0].url, activos[1].url)
+        self.assertNotEqual(activos[0].url, activos[1].url)
         for trabajo in activos:
             app.procesar(trabajo, self.registro, self.api)
         self.assertEqual(self.api.publicar.call_count, 2)

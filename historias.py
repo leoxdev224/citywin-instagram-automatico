@@ -44,6 +44,9 @@ def cargar_plan(carpeta: Path = BASE) -> tuple[dict, dict]:
         ids.add(regla["id"])
         if not re.fullmatch(r"(?:[01]\d|2[0-3]):[0-5]\d", regla["hora"]):
             raise ValueError(f"Hora inválida: {regla['hora']}")
+        desplazamiento = regla.get("desplazamiento_dias", 0)
+        if type(desplazamiento) is not int or not -30 <= desplazamiento <= 30:
+            raise ValueError("desplazamiento_dias debe ser un entero entre -30 y 30.")
         dias = catalogo["grupos"][regla["grupo"]]
         if set(dias) != {str(d) for d in range(1, 32)}:
             raise ValueError(f"El grupo {regla['grupo']} no tiene exactamente los 31 días.")
@@ -57,7 +60,10 @@ def plan_del_dia(fecha: date, horarios: dict, catalogo: dict) -> list[Trabajo]:
     zona = ZoneInfo(horarios["timezone"])
     trabajos = []
     for regla in horarios["publicaciones"]:
-        imagen = catalogo["grupos"][regla["grupo"]][str(fecha.day)]
+        # Ciclo de 31 imágenes, independiente de la cantidad de días del mes.
+        # Por ejemplo: día 20 + 15 posiciones selecciona la imagen 4.
+        dia_imagen = (fecha.day - 1 + regla.get("desplazamiento_dias", 0)) % 31 + 1
+        imagen = catalogo["grupos"][regla["grupo"]][str(dia_imagen)]
         instante = datetime.combine(fecha, time.fromisoformat(regla["hora"]), zona)
         trabajos.append(Trabajo(fecha.isoformat(), regla["id"], instante, regla["grupo"], imagen["archivo"], imagen["url"]))
     return sorted(trabajos, key=lambda trabajo: trabajo.instante)

@@ -1,0 +1,13 @@
+{
+  "timezone": "America/Buenos_Aires",
+  "gracia_minutos": 15,
+  "publicaciones": [
+    {"id": "bono_noche", "hora": "01:00", "grupo": "bono_noche"},
+    {"id": "faltan_madrugada", "hora": "02:30", "grupo": "faltan_30"},
+    {"id": "activos_manana", "hora": "07:00", "grupo": "estamos_activos"},
+    {"id": "bono_manana", "hora": "12:00", "grupo": "bono_manana"},
+    {"id": "activos_tarde", "hora": "16:30", "grupo": "estamos_activos"},
+    {"id": "bono_tarde", "hora": "20:00", "grupo": "bono_tarde"},
+    {"id": "faltan_noche", "hora": "21:30", "grupo": "faltan_30"}
+  ]
+}

@@ -1,0 +1,25 @@
+[Unit]
+Description=Publicar historias de Citywin en Instagram
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=citywin-historias
+Group=citywin-historias
+WorkingDirectory=/opt/citywin-historias
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=BASE_DATOS=/var/lib/citywin-historias/publicaciones.sqlite3
+ExecStart=/opt/citywin-historias/.venv/bin/python /opt/citywin-historias/historias.py ejecutar --publicar
+StateDirectory=citywin-historias
+StateDirectoryMode=0700
+UMask=0077
+TimeoutStartSec=300
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true

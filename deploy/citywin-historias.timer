@@ -1,0 +1,11 @@
+[Unit]
+Description=Revisar las historias de Citywin una vez por minuto
+
+[Timer]
+OnCalendar=*-*-* *:*:00
+AccuracySec=1s
+Persistent=true
+Unit=citywin-historias.service
+
+[Install]
+WantedBy=timers.target

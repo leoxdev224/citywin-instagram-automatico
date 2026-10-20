@@ -1,0 +1,948 @@
+{
+  "version": 1,
+  "cloud_name": "club2vc4",
+  "grupos": {
+    "bono_manana": {
+      "1": {
+        "archivo": "bono_100/1 MAÑANA.png",
+        "public_id": "citywin_historias/bono_100/1 MAÑANA__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/1%20MA%C3%91ANA__png.jpg"
+      },
+      "10": {
+        "archivo": "bono_100/10 MAÑANA .png",
+        "public_id": "citywin_historias/bono_100/10 MAÑANA __png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/10%20MA%C3%91ANA%20__png.jpg"
+      },
+      "11": {
+        "archivo": "bono_100/11 MAÑANA.png",
+        "public_id": "citywin_historias/bono_100/11 MAÑANA__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/11%20MA%C3%91ANA__png.jpg"
+      },
+      "12": {
+        "archivo": "bono_100/12 MAÑANA.png",
+        "public_id": "citywin_historias/bono_100/12 MAÑANA__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/12%20MA%C3%91ANA__png.jpg"
+      },
+      "13": {
+        "archivo": "bono_100/13 MAÑANA.png",
+        "public_id": "citywin_historias/bono_100/13 MAÑANA__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/13%20MA%C3%91ANA__png.jpg"
+      },
+      "14": {
+        "archivo": "bono_100/14 MAÑANA.png",
+        "public_id": "citywin_historias/bono_100/14 MAÑANA__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/14%20MA%C3%91ANA__png.jpg"
+      },
+      "15": {
+        "archivo": "bono_100/15 MAÑANA .png",
+        "public_id": "citywin_historias/bono_100/15 MAÑANA __png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/15%20MA%C3%91ANA%20__png.jpg"
+      },
+      "16": {
+        "archivo": "bono_100/16 MAÑANA .png",
+        "public_id": "citywin_historias/bono_100/16 MAÑANA __png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/16%20MA%C3%91ANA%20__png.jpg"
+      },
+      "17": {
+        "archivo": "bono_100/17 MAÑANA.png",
+        "public_id": "citywin_historias/bono_100/17 MAÑANA__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/17%20MA%C3%91ANA__png.jpg"
+      },
+      "18": {
+        "archivo": "bono_100/18 MAÑANA.png",
+        "public_id": "citywin_historias/bono_100/18 MAÑANA__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/18%20MA%C3%91ANA__png.jpg"
+      },
+      "19": {
+        "archivo": "bono_100/19 MAÑANA.png",
+        "public_id": "citywin_historias/bono_100/19 MAÑANA__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/19%20MA%C3%91ANA__png.jpg"
+      },
+      "2": {
+        "archivo": "bono_100/2 MAÑANA.png",
+        "public_id": "citywin_historias/bono_100/2 MAÑANA__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/2%20MA%C3%91ANA__png.jpg"
+      },
+      "20": {
+        "archivo": "bono_100/20 MAÑANA.png",
+        "public_id": "citywin_historias/bono_100/20 MAÑANA__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/20%20MA%C3%91ANA__png.jpg"
+      },
+      "21": {
+        "archivo": "bono_100/21 MAÑANA .png",
+        "public_id": "citywin_historias/bono_100/21 MAÑANA __png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/21%20MA%C3%91ANA%20__png.jpg"
+      },
+      "22": {
+        "archivo": "bono_100/22 MAÑANA.png",
+        "public_id": "citywin_historias/bono_100/22 MAÑANA__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/22%20MA%C3%91ANA__png.jpg"
+      },
+      "23": {
+        "archivo": "bono_100/23 MAÑANA.png",
+        "public_id": "citywin_historias/bono_100/23 MAÑANA__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/23%20MA%C3%91ANA__png.jpg"
+      },
+      "24": {
+        "archivo": "bono_100/24 MAÑANA.png",
+        "public_id": "citywin_historias/bono_100/24 MAÑANA__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/24%20MA%C3%91ANA__png.jpg"
+      },
+      "25": {
+        "archivo": "bono_100/25 MAÑANA .png",
+        "public_id": "citywin_historias/bono_100/25 MAÑANA __png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/25%20MA%C3%91ANA%20__png.jpg"
+      },
+      "26": {
+        "archivo": "bono_100/26 MAÑANA .png",
+        "public_id": "citywin_historias/bono_100/26 MAÑANA __png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/26%20MA%C3%91ANA%20__png.jpg"
+      },
+      "27": {
+        "archivo": "bono_100/27 MAÑANA.png",
+        "public_id": "citywin_historias/bono_100/27 MAÑANA__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/27%20MA%C3%91ANA__png.jpg"
+      },
+      "28": {
+        "archivo": "bono_100/28 mañana.png",
+        "public_id": "citywin_historias/bono_100/28 mañana__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/28%20ma%C3%B1ana__png.jpg"
+      },
+      "29": {
+        "archivo": "bono_100/29 MAÑANAA.png",
+        "public_id": "citywin_historias/bono_100/29 MAÑANAA__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/29%20MA%C3%91ANAA__png.jpg"
+      },
+      "3": {
+        "archivo": "bono_100/3 MAÑANA.png",
+        "public_id": "citywin_historias/bono_100/3 MAÑANA__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/3%20MA%C3%91ANA__png.jpg"
+      },
+      "30": {
+        "archivo": "bono_100/30 MAÑANA.png",
+        "public_id": "citywin_historias/bono_100/30 MAÑANA__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/30%20MA%C3%91ANA__png.jpg"
+      },
+      "31": {
+        "archivo": "bono_100/31 MAÑANA.png",
+        "public_id": "citywin_historias/bono_100/31 MAÑANA__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/31%20MA%C3%91ANA__png.jpg"
+      },
+      "4": {
+        "archivo": "bono_100/4 MAÑANA .png",
+        "public_id": "citywin_historias/bono_100/4 MAÑANA __png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/4%20MA%C3%91ANA%20__png.jpg"
+      },
+      "5": {
+        "archivo": "bono_100/5 MAÑANA.png",
+        "public_id": "citywin_historias/bono_100/5 MAÑANA__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/5%20MA%C3%91ANA__png.jpg"
+      },
+      "6": {
+        "archivo": "bono_100/6 MAÑANA.png",
+        "public_id": "citywin_historias/bono_100/6 MAÑANA__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/6%20MA%C3%91ANA__png.jpg"
+      },
+      "7": {
+        "archivo": "bono_100/7 MAÑANA.png",
+        "public_id": "citywin_historias/bono_100/7 MAÑANA__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/7%20MA%C3%91ANA__png.jpg"
+      },
+      "8": {
+        "archivo": "bono_100/8 MAÑANA.png",
+        "public_id": "citywin_historias/bono_100/8 MAÑANA__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/8%20MA%C3%91ANA__png.jpg"
+      },
+      "9": {
+        "archivo": "bono_100/9 MAÑANA.png",
+        "public_id": "citywin_historias/bono_100/9 MAÑANA__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/9%20MA%C3%91ANA__png.jpg"
+      }
+    },
+    "bono_tarde": {
+      "1": {
+        "archivo": "bono_100/1 TARDE.png",
+        "public_id": "citywin_historias/bono_100/1 TARDE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/1%20TARDE__png.jpg"
+      },
+      "10": {
+        "archivo": "bono_100/10 TARDE .png",
+        "public_id": "citywin_historias/bono_100/10 TARDE __png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/10%20TARDE%20__png.jpg"
+      },
+      "11": {
+        "archivo": "bono_100/11 TARDE.png",
+        "public_id": "citywin_historias/bono_100/11 TARDE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/11%20TARDE__png.jpg"
+      },
+      "12": {
+        "archivo": "bono_100/12 TARDE.png",
+        "public_id": "citywin_historias/bono_100/12 TARDE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/12%20TARDE__png.jpg"
+      },
+      "13": {
+        "archivo": "bono_100/13 TARDE.png",
+        "public_id": "citywin_historias/bono_100/13 TARDE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/13%20TARDE__png.jpg"
+      },
+      "14": {
+        "archivo": "bono_100/14 TARDE.png",
+        "public_id": "citywin_historias/bono_100/14 TARDE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/14%20TARDE__png.jpg"
+      },
+      "15": {
+        "archivo": "bono_100/15 TARDE.png",
+        "public_id": "citywin_historias/bono_100/15 TARDE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/15%20TARDE__png.jpg"
+      },
+      "16": {
+        "archivo": "bono_100/16 TARDE .png",
+        "public_id": "citywin_historias/bono_100/16 TARDE __png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/16%20TARDE%20__png.jpg"
+      },
+      "17": {
+        "archivo": "bono_100/17 TARDE.png",
+        "public_id": "citywin_historias/bono_100/17 TARDE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/17%20TARDE__png.jpg"
+      },
+      "18": {
+        "archivo": "bono_100/18 TARDE.png",
+        "public_id": "citywin_historias/bono_100/18 TARDE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/18%20TARDE__png.jpg"
+      },
+      "19": {
+        "archivo": "bono_100/19 TARDE.png",
+        "public_id": "citywin_historias/bono_100/19 TARDE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/19%20TARDE__png.jpg"
+      },
+      "2": {
+        "archivo": "bono_100/2 TARDE.png",
+        "public_id": "citywin_historias/bono_100/2 TARDE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/2%20TARDE__png.jpg"
+      },
+      "20": {
+        "archivo": "bono_100/20 TARDE.png",
+        "public_id": "citywin_historias/bono_100/20 TARDE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/20%20TARDE__png.jpg"
+      },
+      "21": {
+        "archivo": "bono_100/21 TARDE.png",
+        "public_id": "citywin_historias/bono_100/21 TARDE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/21%20TARDE__png.jpg"
+      },
+      "22": {
+        "archivo": "bono_100/22 TARDE.png",
+        "public_id": "citywin_historias/bono_100/22 TARDE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/22%20TARDE__png.jpg"
+      },
+      "23": {
+        "archivo": "bono_100/23 TARDE.png",
+        "public_id": "citywin_historias/bono_100/23 TARDE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/23%20TARDE__png.jpg"
+      },
+      "24": {
+        "archivo": "bono_100/24 TARDE.png",
+        "public_id": "citywin_historias/bono_100/24 TARDE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/24%20TARDE__png.jpg"
+      },
+      "25": {
+        "archivo": "bono_100/25 TARDE.png",
+        "public_id": "citywin_historias/bono_100/25 TARDE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/25%20TARDE__png.jpg"
+      },
+      "26": {
+        "archivo": "bono_100/26 TARDE .png",
+        "public_id": "citywin_historias/bono_100/26 TARDE __png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/26%20TARDE%20__png.jpg"
+      },
+      "27": {
+        "archivo": "bono_100/27 TARDE.png",
+        "public_id": "citywin_historias/bono_100/27 TARDE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/27%20TARDE__png.jpg"
+      },
+      "28": {
+        "archivo": "bono_100/28 TARDE .png",
+        "public_id": "citywin_historias/bono_100/28 TARDE __png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/28%20TARDE%20__png.jpg"
+      },
+      "29": {
+        "archivo": "bono_100/29 TARDE .png",
+        "public_id": "citywin_historias/bono_100/29 TARDE __png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/29%20TARDE%20__png.jpg"
+      },
+      "3": {
+        "archivo": "bono_100/3 TARDE.png",
+        "public_id": "citywin_historias/bono_100/3 TARDE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/3%20TARDE__png.jpg"
+      },
+      "30": {
+        "archivo": "bono_100/30 TARDE.png",
+        "public_id": "citywin_historias/bono_100/30 TARDE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/30%20TARDE__png.jpg"
+      },
+      "31": {
+        "archivo": "bono_100/31 TARDE.png",
+        "public_id": "citywin_historias/bono_100/31 TARDE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/31%20TARDE__png.jpg"
+      },
+      "4": {
+        "archivo": "bono_100/4 TARDE.png",
+        "public_id": "citywin_historias/bono_100/4 TARDE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/4%20TARDE__png.jpg"
+      },
+      "5": {
+        "archivo": "bono_100/5 TARDE.png",
+        "public_id": "citywin_historias/bono_100/5 TARDE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/5%20TARDE__png.jpg"
+      },
+      "6": {
+        "archivo": "bono_100/6 TARDE.png",
+        "public_id": "citywin_historias/bono_100/6 TARDE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/6%20TARDE__png.jpg"
+      },
+      "7": {
+        "archivo": "bono_100/7 TARDE.png",
+        "public_id": "citywin_historias/bono_100/7 TARDE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/7%20TARDE__png.jpg"
+      },
+      "8": {
+        "archivo": "bono_100/8 TARDE.png",
+        "public_id": "citywin_historias/bono_100/8 TARDE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/8%20TARDE__png.jpg"
+      },
+      "9": {
+        "archivo": "bono_100/9 TARDE.png",
+        "public_id": "citywin_historias/bono_100/9 TARDE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/9%20TARDE__png.jpg"
+      }
+    },
+    "bono_noche": {
+      "1": {
+        "archivo": "bono_100/1 NOCHE.png",
+        "public_id": "citywin_historias/bono_100/1 NOCHE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/1%20NOCHE__png.jpg"
+      },
+      "10": {
+        "archivo": "bono_100/10 NOCHE.png",
+        "public_id": "citywin_historias/bono_100/10 NOCHE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/10%20NOCHE__png.jpg"
+      },
+      "11": {
+        "archivo": "bono_100/11 NOCHE.png",
+        "public_id": "citywin_historias/bono_100/11 NOCHE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/11%20NOCHE__png.jpg"
+      },
+      "12": {
+        "archivo": "bono_100/12 NOCHE.png",
+        "public_id": "citywin_historias/bono_100/12 NOCHE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/12%20NOCHE__png.jpg"
+      },
+      "13": {
+        "archivo": "bono_100/13 NOCHE.png",
+        "public_id": "citywin_historias/bono_100/13 NOCHE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/13%20NOCHE__png.jpg"
+      },
+      "14": {
+        "archivo": "bono_100/14 NOCHE.png",
+        "public_id": "citywin_historias/bono_100/14 NOCHE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/14%20NOCHE__png.jpg"
+      },
+      "15": {
+        "archivo": "bono_100/15 NOCHE.png",
+        "public_id": "citywin_historias/bono_100/15 NOCHE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/15%20NOCHE__png.jpg"
+      },
+      "16": {
+        "archivo": "bono_100/16 NOCHE.png",
+        "public_id": "citywin_historias/bono_100/16 NOCHE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/16%20NOCHE__png.jpg"
+      },
+      "17": {
+        "archivo": "bono_100/17 NOCHE.png",
+        "public_id": "citywin_historias/bono_100/17 NOCHE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/17%20NOCHE__png.jpg"
+      },
+      "18": {
+        "archivo": "bono_100/18 NOCHE .png",
+        "public_id": "citywin_historias/bono_100/18 NOCHE __png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/18%20NOCHE%20__png.jpg"
+      },
+      "19": {
+        "archivo": "bono_100/19 NOCHE.png",
+        "public_id": "citywin_historias/bono_100/19 NOCHE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/19%20NOCHE__png.jpg"
+      },
+      "2": {
+        "archivo": "bono_100/2 NOCHE .png",
+        "public_id": "citywin_historias/bono_100/2 NOCHE __png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/2%20NOCHE%20__png.jpg"
+      },
+      "20": {
+        "archivo": "bono_100/20 NOCHE .png",
+        "public_id": "citywin_historias/bono_100/20 NOCHE __png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/20%20NOCHE%20__png.jpg"
+      },
+      "21": {
+        "archivo": "bono_100/21 NOCHE.png",
+        "public_id": "citywin_historias/bono_100/21 NOCHE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/21%20NOCHE__png.jpg"
+      },
+      "22": {
+        "archivo": "bono_100/22 NOCHE.png",
+        "public_id": "citywin_historias/bono_100/22 NOCHE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/22%20NOCHE__png.jpg"
+      },
+      "23": {
+        "archivo": "bono_100/23 NOCHE.png",
+        "public_id": "citywin_historias/bono_100/23 NOCHE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/23%20NOCHE__png.jpg"
+      },
+      "24": {
+        "archivo": "bono_100/24 NOCHE.png",
+        "public_id": "citywin_historias/bono_100/24 NOCHE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/24%20NOCHE__png.jpg"
+      },
+      "25": {
+        "archivo": "bono_100/25 NOCHE.png",
+        "public_id": "citywin_historias/bono_100/25 NOCHE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/25%20NOCHE__png.jpg"
+      },
+      "26": {
+        "archivo": "bono_100/26 NOCHE.png",
+        "public_id": "citywin_historias/bono_100/26 NOCHE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/26%20NOCHE__png.jpg"
+      },
+      "27": {
+        "archivo": "bono_100/27 NOCHE.png",
+        "public_id": "citywin_historias/bono_100/27 NOCHE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/27%20NOCHE__png.jpg"
+      },
+      "28": {
+        "archivo": "bono_100/28 NOCHE.png",
+        "public_id": "citywin_historias/bono_100/28 NOCHE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/28%20NOCHE__png.jpg"
+      },
+      "29": {
+        "archivo": "bono_100/29 NOCHE.png",
+        "public_id": "citywin_historias/bono_100/29 NOCHE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/29%20NOCHE__png.jpg"
+      },
+      "3": {
+        "archivo": "bono_100/3 NOCHE.png",
+        "public_id": "citywin_historias/bono_100/3 NOCHE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/3%20NOCHE__png.jpg"
+      },
+      "30": {
+        "archivo": "bono_100/30 NOCHE.png",
+        "public_id": "citywin_historias/bono_100/30 NOCHE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/30%20NOCHE__png.jpg"
+      },
+      "31": {
+        "archivo": "bono_100/31 NOCHE.png",
+        "public_id": "citywin_historias/bono_100/31 NOCHE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/31%20NOCHE__png.jpg"
+      },
+      "4": {
+        "archivo": "bono_100/4 NOCHE.png",
+        "public_id": "citywin_historias/bono_100/4 NOCHE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/4%20NOCHE__png.jpg"
+      },
+      "5": {
+        "archivo": "bono_100/5 NOCHE.png",
+        "public_id": "citywin_historias/bono_100/5 NOCHE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/5%20NOCHE__png.jpg"
+      },
+      "6": {
+        "archivo": "bono_100/6 NOCHE .png",
+        "public_id": "citywin_historias/bono_100/6 NOCHE __png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/6%20NOCHE%20__png.jpg"
+      },
+      "7": {
+        "archivo": "bono_100/7 NOCHE.png",
+        "public_id": "citywin_historias/bono_100/7 NOCHE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/7%20NOCHE__png.jpg"
+      },
+      "8": {
+        "archivo": "bono_100/8 NOCHE .png",
+        "public_id": "citywin_historias/bono_100/8 NOCHE __png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/8%20NOCHE%20__png.jpg"
+      },
+      "9": {
+        "archivo": "bono_100/9 NOCHE.png",
+        "public_id": "citywin_historias/bono_100/9 NOCHE__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/bono_100/9%20NOCHE__png.jpg"
+      }
+    },
+    "estamos_activos": {
+      "1": {
+        "archivo": "estamos_activos/Dia 1.png",
+        "public_id": "citywin_historias/estamos_activos/Dia 1__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/estamos_activos/Dia%201__png.jpg"
+      },
+      "10": {
+        "archivo": "estamos_activos/Dia 10.png",
+        "public_id": "citywin_historias/estamos_activos/Dia 10__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/estamos_activos/Dia%2010__png.jpg"
+      },
+      "11": {
+        "archivo": "estamos_activos/Dia 11.png",
+        "public_id": "citywin_historias/estamos_activos/Dia 11__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/estamos_activos/Dia%2011__png.jpg"
+      },
+      "12": {
+        "archivo": "estamos_activos/Dia 12.png",
+        "public_id": "citywin_historias/estamos_activos/Dia 12__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/estamos_activos/Dia%2012__png.jpg"
+      },
+      "13": {
+        "archivo": "estamos_activos/Dia 13.png",
+        "public_id": "citywin_historias/estamos_activos/Dia 13__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/estamos_activos/Dia%2013__png.jpg"
+      },
+      "14": {
+        "archivo": "estamos_activos/Dia 14.png",
+        "public_id": "citywin_historias/estamos_activos/Dia 14__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/estamos_activos/Dia%2014__png.jpg"
+      },
+      "15": {
+        "archivo": "estamos_activos/Dia 15.png",
+        "public_id": "citywin_historias/estamos_activos/Dia 15__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/estamos_activos/Dia%2015__png.jpg"
+      },
+      "16": {
+        "archivo": "estamos_activos/Dia 16.png",
+        "public_id": "citywin_historias/estamos_activos/Dia 16__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/estamos_activos/Dia%2016__png.jpg"
+      },
+      "17": {
+        "archivo": "estamos_activos/Dia 17.png",
+        "public_id": "citywin_historias/estamos_activos/Dia 17__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/estamos_activos/Dia%2017__png.jpg"
+      },
+      "18": {
+        "archivo": "estamos_activos/Dia 18.png",
+        "public_id": "citywin_historias/estamos_activos/Dia 18__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/estamos_activos/Dia%2018__png.jpg"
+      },
+      "19": {
+        "archivo": "estamos_activos/Dia 19.png",
+        "public_id": "citywin_historias/estamos_activos/Dia 19__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/estamos_activos/Dia%2019__png.jpg"
+      },
+      "2": {
+        "archivo": "estamos_activos/Dia 2.png",
+        "public_id": "citywin_historias/estamos_activos/Dia 2__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/estamos_activos/Dia%202__png.jpg"
+      },
+      "20": {
+        "archivo": "estamos_activos/Dia 20.png",
+        "public_id": "citywin_historias/estamos_activos/Dia 20__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/estamos_activos/Dia%2020__png.jpg"
+      },
+      "21": {
+        "archivo": "estamos_activos/Dia 21.png",
+        "public_id": "citywin_historias/estamos_activos/Dia 21__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/estamos_activos/Dia%2021__png.jpg"
+      },
+      "22": {
+        "archivo": "estamos_activos/Dia 22.png",
+        "public_id": "citywin_historias/estamos_activos/Dia 22__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/estamos_activos/Dia%2022__png.jpg"
+      },
+      "23": {
+        "archivo": "estamos_activos/Dia 23.png",
+        "public_id": "citywin_historias/estamos_activos/Dia 23__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/estamos_activos/Dia%2023__png.jpg"
+      },
+      "24": {
+        "archivo": "estamos_activos/Dia 24.png",
+        "public_id": "citywin_historias/estamos_activos/Dia 24__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/estamos_activos/Dia%2024__png.jpg"
+      },
+      "25": {
+        "archivo": "estamos_activos/Dia 25.png",
+        "public_id": "citywin_historias/estamos_activos/Dia 25__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/estamos_activos/Dia%2025__png.jpg"
+      },
+      "26": {
+        "archivo": "estamos_activos/Dia 26.png",
+        "public_id": "citywin_historias/estamos_activos/Dia 26__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/estamos_activos/Dia%2026__png.jpg"
+      },
+      "27": {
+        "archivo": "estamos_activos/Dia 27.png",
+        "public_id": "citywin_historias/estamos_activos/Dia 27__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/estamos_activos/Dia%2027__png.jpg"
+      },
+      "28": {
+        "archivo": "estamos_activos/Dia 28.png",
+        "public_id": "citywin_historias/estamos_activos/Dia 28__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/estamos_activos/Dia%2028__png.jpg"
+      },
+      "29": {
+        "archivo": "estamos_activos/Dia 29.png",
+        "public_id": "citywin_historias/estamos_activos/Dia 29__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/estamos_activos/Dia%2029__png.jpg"
+      },
+      "3": {
+        "archivo": "estamos_activos/Dia 3.png",
+        "public_id": "citywin_historias/estamos_activos/Dia 3__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/estamos_activos/Dia%203__png.jpg"
+      },
+      "30": {
+        "archivo": "estamos_activos/Dia 30.png",
+        "public_id": "citywin_historias/estamos_activos/Dia 30__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/estamos_activos/Dia%2030__png.jpg"
+      },
+      "31": {
+        "archivo": "estamos_activos/Dia 31.png",
+        "public_id": "citywin_historias/estamos_activos/Dia 31__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/estamos_activos/Dia%2031__png.jpg"
+      },
+      "4": {
+        "archivo": "estamos_activos/Dia 4.png",
+        "public_id": "citywin_historias/estamos_activos/Dia 4__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/estamos_activos/Dia%204__png.jpg"
+      },
+      "5": {
+        "archivo": "estamos_activos/Dia 5.png",
+        "public_id": "citywin_historias/estamos_activos/Dia 5__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/estamos_activos/Dia%205__png.jpg"
+      },
+      "6": {
+        "archivo": "estamos_activos/Dia 6.png",
+        "public_id": "citywin_historias/estamos_activos/Dia 6__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/estamos_activos/Dia%206__png.jpg"
+      },
+      "7": {
+        "archivo": "estamos_activos/Dia 7.png",
+        "public_id": "citywin_historias/estamos_activos/Dia 7__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/estamos_activos/Dia%207__png.jpg"
+      },
+      "8": {
+        "archivo": "estamos_activos/Dia 8.png",
+        "public_id": "citywin_historias/estamos_activos/Dia 8__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/estamos_activos/Dia%208__png.jpg"
+      },
+      "9": {
+        "archivo": "estamos_activos/Dia 9.png",
+        "public_id": "citywin_historias/estamos_activos/Dia 9__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/estamos_activos/Dia%209__png.jpg"
+      }
+    },
+    "faltan_30": {
+      "1": {
+        "archivo": "faltan_30/DIA 1.png",
+        "public_id": "citywin_historias/faltan_30/DIA 1__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/faltan_30/DIA%201__png.jpg"
+      },
+      "10": {
+        "archivo": "faltan_30/DIA 10.png",
+        "public_id": "citywin_historias/faltan_30/DIA 10__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/faltan_30/DIA%2010__png.jpg"
+      },
+      "11": {
+        "archivo": "faltan_30/DIA 11.png",
+        "public_id": "citywin_historias/faltan_30/DIA 11__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/faltan_30/DIA%2011__png.jpg"
+      },
+      "12": {
+        "archivo": "faltan_30/DIA 12.png",
+        "public_id": "citywin_historias/faltan_30/DIA 12__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/faltan_30/DIA%2012__png.jpg"
+      },
+      "13": {
+        "archivo": "faltan_30/DIA 13.png",
+        "public_id": "citywin_historias/faltan_30/DIA 13__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/faltan_30/DIA%2013__png.jpg"
+      },
+      "14": {
+        "archivo": "faltan_30/DIA 14.png",
+        "public_id": "citywin_historias/faltan_30/DIA 14__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/faltan_30/DIA%2014__png.jpg"
+      },
+      "15": {
+        "archivo": "faltan_30/DIA 15.png",
+        "public_id": "citywin_historias/faltan_30/DIA 15__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/faltan_30/DIA%2015__png.jpg"
+      },
+      "16": {
+        "archivo": "faltan_30/DIA 16.png",
+        "public_id": "citywin_historias/faltan_30/DIA 16__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/faltan_30/DIA%2016__png.jpg"
+      },
+      "17": {
+        "archivo": "faltan_30/DIA 17.png",
+        "public_id": "citywin_historias/faltan_30/DIA 17__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/faltan_30/DIA%2017__png.jpg"
+      },
+      "18": {
+        "archivo": "faltan_30/DIA 18.png",
+        "public_id": "citywin_historias/faltan_30/DIA 18__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/faltan_30/DIA%2018__png.jpg"
+      },
+      "19": {
+        "archivo": "faltan_30/DIA 19.png",
+        "public_id": "citywin_historias/faltan_30/DIA 19__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/faltan_30/DIA%2019__png.jpg"
+      },
+      "2": {
+        "archivo": "faltan_30/DIA 2.png",
+        "public_id": "citywin_historias/faltan_30/DIA 2__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/faltan_30/DIA%202__png.jpg"
+      },
+      "20": {
+        "archivo": "faltan_30/DIA 20.png",
+        "public_id": "citywin_historias/faltan_30/DIA 20__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/faltan_30/DIA%2020__png.jpg"
+      },
+      "21": {
+        "archivo": "faltan_30/DIA 21.png",
+        "public_id": "citywin_historias/faltan_30/DIA 21__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/faltan_30/DIA%2021__png.jpg"
+      },
+      "22": {
+        "archivo": "faltan_30/DIA 22.png",
+        "public_id": "citywin_historias/faltan_30/DIA 22__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/faltan_30/DIA%2022__png.jpg"
+      },
+      "23": {
+        "archivo": "faltan_30/DIA 23.png",
+        "public_id": "citywin_historias/faltan_30/DIA 23__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/faltan_30/DIA%2023__png.jpg"
+      },
+      "24": {
+        "archivo": "faltan_30/DIA 24.png",
+        "public_id": "citywin_historias/faltan_30/DIA 24__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/faltan_30/DIA%2024__png.jpg"
+      },
+      "25": {
+        "archivo": "faltan_30/DIA 25.png",
+        "public_id": "citywin_historias/faltan_30/DIA 25__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/faltan_30/DIA%2025__png.jpg"
+      },
+      "26": {
+        "archivo": "faltan_30/DIA 26.png",
+        "public_id": "citywin_historias/faltan_30/DIA 26__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/faltan_30/DIA%2026__png.jpg"
+      },
+      "27": {
+        "archivo": "faltan_30/DIA 27.png",
+        "public_id": "citywin_historias/faltan_30/DIA 27__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/faltan_30/DIA%2027__png.jpg"
+      },
+      "28": {
+        "archivo": "faltan_30/DIA 28.png",
+        "public_id": "citywin_historias/faltan_30/DIA 28__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/faltan_30/DIA%2028__png.jpg"
+      },
+      "29": {
+        "archivo": "faltan_30/DIA 29.png",
+        "public_id": "citywin_historias/faltan_30/DIA 29__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/faltan_30/DIA%2029__png.jpg"
+      },
+      "3": {
+        "archivo": "faltan_30/DIA 3.png",
+        "public_id": "citywin_historias/faltan_30/DIA 3__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/faltan_30/DIA%203__png.jpg"
+      },
+      "30": {
+        "archivo": "faltan_30/DIA 30.png",
+        "public_id": "citywin_historias/faltan_30/DIA 30__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/faltan_30/DIA%2030__png.jpg"
+      },
+      "31": {
+        "archivo": "faltan_30/DIA 31.png",
+        "public_id": "citywin_historias/faltan_30/DIA 31__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/faltan_30/DIA%2031__png.jpg"
+      },
+      "4": {
+        "archivo": "faltan_30/DIA 4.png",
+        "public_id": "citywin_historias/faltan_30/DIA 4__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/faltan_30/DIA%204__png.jpg"
+      },
+      "5": {
+        "archivo": "faltan_30/DIA 5.png",
+        "public_id": "citywin_historias/faltan_30/DIA 5__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/faltan_30/DIA%205__png.jpg"
+      },
+      "6": {
+        "archivo": "faltan_30/DIA 6.png",
+        "public_id": "citywin_historias/faltan_30/DIA 6__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/faltan_30/DIA%206__png.jpg"
+      },
+      "7": {
+        "archivo": "faltan_30/DIA 7.png",
+        "public_id": "citywin_historias/faltan_30/DIA 7__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/faltan_30/DIA%207__png.jpg"
+      },
+      "8": {
+        "archivo": "faltan_30/DIA 8.png",
+        "public_id": "citywin_historias/faltan_30/DIA 8__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/faltan_30/DIA%208__png.jpg"
+      },
+      "9": {
+        "archivo": "faltan_30/DIA 9.png",
+        "public_id": "citywin_historias/faltan_30/DIA 9__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/faltan_30/DIA%209__png.jpg"
+      }
+    },
+    "extra": {
+      "1": {
+        "archivo": "extra/Fichas extra IG 1.png",
+        "public_id": "citywin_historias/extra/Fichas extra IG 1__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/extra/Fichas%20extra%20IG%201__png.jpg"
+      },
+      "10": {
+        "archivo": "extra/Fichas extra IG 10.png",
+        "public_id": "citywin_historias/extra/Fichas extra IG 10__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/extra/Fichas%20extra%20IG%2010__png.jpg"
+      },
+      "11": {
+        "archivo": "extra/Fichas extra IG 11.png",
+        "public_id": "citywin_historias/extra/Fichas extra IG 11__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/extra/Fichas%20extra%20IG%2011__png.jpg"
+      },
+      "12": {
+        "archivo": "extra/Fichas extra IG 12.png",
+        "public_id": "citywin_historias/extra/Fichas extra IG 12__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/extra/Fichas%20extra%20IG%2012__png.jpg"
+      },
+      "13": {
+        "archivo": "extra/Fichas extra IG 13.png",
+        "public_id": "citywin_historias/extra/Fichas extra IG 13__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/extra/Fichas%20extra%20IG%2013__png.jpg"
+      },
+      "14": {
+        "archivo": "extra/Fichas extra IG 14.png",
+        "public_id": "citywin_historias/extra/Fichas extra IG 14__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/extra/Fichas%20extra%20IG%2014__png.jpg"
+      },
+      "15": {
+        "archivo": "extra/Fichas extra IG 15.png",
+        "public_id": "citywin_historias/extra/Fichas extra IG 15__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/extra/Fichas%20extra%20IG%2015__png.jpg"
+      },
+      "16": {
+        "archivo": "extra/Fichas extra IG 16.png",
+        "public_id": "citywin_historias/extra/Fichas extra IG 16__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/extra/Fichas%20extra%20IG%2016__png.jpg"
+      },
+      "17": {
+        "archivo": "extra/Fichas extra IG 17.png",
+        "public_id": "citywin_historias/extra/Fichas extra IG 17__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/extra/Fichas%20extra%20IG%2017__png.jpg"
+      },
+      "18": {
+        "archivo": "extra/Fichas extra IG 18.png",
+        "public_id": "citywin_historias/extra/Fichas extra IG 18__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/extra/Fichas%20extra%20IG%2018__png.jpg"
+      },
+      "19": {
+        "archivo": "extra/Fichas extra IG 19.png",
+        "public_id": "citywin_historias/extra/Fichas extra IG 19__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/extra/Fichas%20extra%20IG%2019__png.jpg"
+      },
+      "2": {
+        "archivo": "extra/Fichas extra IG 2.png",
+        "public_id": "citywin_historias/extra/Fichas extra IG 2__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/extra/Fichas%20extra%20IG%202__png.jpg"
+      },
+      "20": {
+        "archivo": "extra/Fichas extra IG 20.png",
+        "public_id": "citywin_historias/extra/Fichas extra IG 20__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/extra/Fichas%20extra%20IG%2020__png.jpg"
+      },
+      "21": {
+        "archivo": "extra/Fichas extra IG 21.png",
+        "public_id": "citywin_historias/extra/Fichas extra IG 21__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/extra/Fichas%20extra%20IG%2021__png.jpg"
+      },
+      "22": {
+        "archivo": "extra/Fichas extra IG 22.png",
+        "public_id": "citywin_historias/extra/Fichas extra IG 22__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/extra/Fichas%20extra%20IG%2022__png.jpg"
+      },
+      "23": {
+        "archivo": "extra/Fichas extra IG 23.png",
+        "public_id": "citywin_historias/extra/Fichas extra IG 23__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/extra/Fichas%20extra%20IG%2023__png.jpg"
+      },
+      "24": {
+        "archivo": "extra/Fichas extra IG 24.png",
+        "public_id": "citywin_historias/extra/Fichas extra IG 24__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/extra/Fichas%20extra%20IG%2024__png.jpg"
+      },
+      "25": {
+        "archivo": "extra/Fichas extra IG 25.png",
+        "public_id": "citywin_historias/extra/Fichas extra IG 25__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/extra/Fichas%20extra%20IG%2025__png.jpg"
+      },
+      "26": {
+        "archivo": "extra/Fichas extra IG 26.png",
+        "public_id": "citywin_historias/extra/Fichas extra IG 26__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/extra/Fichas%20extra%20IG%2026__png.jpg"
+      },
+      "27": {
+        "archivo": "extra/Fichas extra IG 27.png",
+        "public_id": "citywin_historias/extra/Fichas extra IG 27__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/extra/Fichas%20extra%20IG%2027__png.jpg"
+      },
+      "28": {
+        "archivo": "extra/Fichas extra IG 28.png",
+        "public_id": "citywin_historias/extra/Fichas extra IG 28__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/extra/Fichas%20extra%20IG%2028__png.jpg"
+      },
+      "29": {
+        "archivo": "extra/Fichas extra IG 29.png",
+        "public_id": "citywin_historias/extra/Fichas extra IG 29__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/extra/Fichas%20extra%20IG%2029__png.jpg"
+      },
+      "3": {
+        "archivo": "extra/Fichas extra IG 3.png",
+        "public_id": "citywin_historias/extra/Fichas extra IG 3__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/extra/Fichas%20extra%20IG%203__png.jpg"
+      },
+      "30": {
+        "archivo": "extra/Fichas extra IG 30.png",
+        "public_id": "citywin_historias/extra/Fichas extra IG 30__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/extra/Fichas%20extra%20IG%2030__png.jpg"
+      },
+      "31": {
+        "archivo": "extra/Fichas extra IG 31.png",
+        "public_id": "citywin_historias/extra/Fichas extra IG 31__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/extra/Fichas%20extra%20IG%2031__png.jpg"
+      },
+      "4": {
+        "archivo": "extra/Fichas extra IG 4.png",
+        "public_id": "citywin_historias/extra/Fichas extra IG 4__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/extra/Fichas%20extra%20IG%204__png.jpg"
+      },
+      "5": {
+        "archivo": "extra/Fichas extra IG 5.png",
+        "public_id": "citywin_historias/extra/Fichas extra IG 5__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/extra/Fichas%20extra%20IG%205__png.jpg"
+      },
+      "6": {
+        "archivo": "extra/Fichas extra IG 6.png",
+        "public_id": "citywin_historias/extra/Fichas extra IG 6__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/extra/Fichas%20extra%20IG%206__png.jpg"
+      },
+      "7": {
+        "archivo": "extra/Fichas extra IG 7.png",
+        "public_id": "citywin_historias/extra/Fichas extra IG 7__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/extra/Fichas%20extra%20IG%207__png.jpg"
+      },
+      "8": {
+        "archivo": "extra/Fichas extra IG 8.png",
+        "public_id": "citywin_historias/extra/Fichas extra IG 8__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/extra/Fichas%20extra%20IG%208__png.jpg"
+      },
+      "9": {
+        "archivo": "extra/Fichas extra IG 9.png",
+        "public_id": "citywin_historias/extra/Fichas extra IG 9__png",
+        "url": "https://res.cloudinary.com/club2vc4/image/upload/f_jpg,q_85/citywin_historias/extra/Fichas%20extra%20IG%209__png.jpg"
+      }
+    }
+  }
+}

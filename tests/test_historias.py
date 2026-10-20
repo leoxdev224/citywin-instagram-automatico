@@ -21,10 +21,10 @@ class PlanTests(unittest.TestCase):
     def setUpClass(cls):
         cls.horarios, cls.catalogo = app.cargar_plan()
 
-    def test_siete_horarios_exactos(self):
+    def test_ocho_horarios_exactos(self):
         plan = app.plan_del_dia(date(2026, 10, 31), self.horarios, self.catalogo)
-        self.assertEqual([t.instante.strftime("%H:%M") for t in plan], ["01:00", "02:30", "07:00", "12:00", "16:30", "20:00", "21:30"])
-        self.assertEqual([t.grupo for t in plan], ["bono_noche", "faltan_30", "estamos_activos", "bono_manana", "estamos_activos", "bono_tarde", "faltan_30"])
+        self.assertEqual([t.instante.strftime("%H:%M") for t in plan], ["01:00", "02:30", "07:00", "12:00", "15:00", "16:30", "20:00", "21:30"])
+        self.assertEqual([t.grupo for t in plan], ["bono_noche", "faltan_30", "estamos_activos", "bono_manana", "extra", "estamos_activos", "bono_tarde", "faltan_30"])
         for trabajo in plan:
             dia = "15" if trabajo.slot in {"activos_tarde", "faltan_noche"} else "31"
             self.assertEqual(trabajo.url, self.catalogo["grupos"][trabajo.grupo][dia]["url"])
@@ -33,8 +33,8 @@ class PlanTests(unittest.TestCase):
     def test_31_dias_y_urls_originales(self):
         for dia in range(1, 32):
             plan = app.plan_del_dia(date(2026, 10, dia), self.horarios, self.catalogo)
-            self.assertEqual(len(plan), 7)
-            self.assertEqual(len({t.slot for t in plan}), 7)
+            self.assertEqual(len(plan), 8)
+            self.assertEqual(len({t.slot for t in plan}), 8)
             self.assertTrue(all("f_jpg,q_85/" in t.url and t.url.endswith(".jpg") for t in plan))
         dia29 = app.plan_del_dia(date(2026, 10, 29), self.horarios, self.catalogo)
         manana = next(t for t in dia29 if t.slot == "bono_manana")
@@ -63,13 +63,28 @@ class PlanTests(unittest.TestCase):
             self.assertNotEqual(plan["faltan_madrugada"].url, plan["faltan_noche"].url)
             for slot in usadas:
                 usadas[slot].add(plan[slot].url)
-            self.assertTrue(all(t.grupo != "extra" for t in plan.values()))
+            self.assertEqual(plan["extra_diario"].url, self.catalogo["grupos"]["extra"][str(dia)]["url"])
         self.assertEqual({slot: len(urls) for slot, urls in usadas.items()}, {"activos_tarde": 31, "faltan_noche": 31})
 
     def test_febrero_usa_el_mismo_catalogo_de_31(self):
         plan = {t.slot: t for t in app.plan_del_dia(date(2026, 2, 28), self.horarios, self.catalogo)}
         self.assertEqual(plan["activos_manana"].url, self.catalogo["grupos"]["estamos_activos"]["28"]["url"])
         self.assertEqual(plan["activos_tarde"].url, self.catalogo["grupos"]["estamos_activos"]["12"]["url"])
+
+    def test_extra_se_publica_una_vez_y_respeta_ventana(self):
+        for dia in (1, 20, 31):
+            with self.subTest(dia=dia):
+                plan = app.plan_del_dia(date(2026, 10, dia), self.horarios, self.catalogo)
+                extra = [t for t in plan if t.grupo == "extra"]
+                self.assertEqual(len(extra), 1)
+                self.assertEqual(extra[0].instante.strftime("%H:%M"), "15:00")
+                self.assertEqual(extra[0].url, self.catalogo["grupos"]["extra"][str(dia)]["url"])
+        for hora, cantidad in (("14:59:59", 0), ("15:00:00", 1), ("15:14:59", 1), ("15:15:00", 0)):
+            with self.subTest(hora=hora):
+                pendientes = app.trabajos_pendientes(datetime.fromisoformat(f"2026-10-20T{hora}-03:00"), self.horarios, self.catalogo)
+                self.assertEqual(len(pendientes), cantidad)
+                if pendientes:
+                    self.assertEqual(pendientes[0].slot, "extra_diario")
 
     def test_rechaza_desplazamientos_invalidos(self):
         for desplazamiento in (31, -31, 1.5, "15", True):

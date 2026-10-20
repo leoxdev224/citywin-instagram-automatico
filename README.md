@@ -12,13 +12,14 @@ Zona horaria: **America/Buenos_Aires (Argentina)**.
 | 02:30 | faltan_30 |
 | 07:00 | estamos_activos |
 | 12:00 | bono_100, MAÑANA |
+| 15:00 | extra, imagen del día |
 | 16:30 | estamos_activos, desplazada 15 posiciones |
 | 20:00 | bono_100, TARDE |
 | 21:30 | faltan_30, desplazada 15 posiciones |
 
 Se usa el día calendario local: a la 01:00 del día 21 se usa `21 NOCHE`, no la imagen del día 20. Las publicaciones de las 02:30 y 07:00 usan la imagen con el número del día. Las de las 16:30 y 21:30 usan la imagen de 15 posiciones después en un ciclo de **31 imágenes**: día 1 → imagen 16; día 16 → imagen 31; día 17 → imagen 1; día 20 → imagen 4; día 31 → imagen 15. El desplazamiento se configura por horario con `desplazamiento_dias`; su ausencia equivale a 0. No cambia la fecha ni la hora de publicación.
 
-Al comenzar el mes vuelve a usarse el día 1 como referencia. El catálogo mantiene 31 imágenes incluso en febrero: por ejemplo, el 28 de febrero usa la imagen 28 en la primera publicación y la 12 en la segunda. `extra` está en el catálogo y sigue **sin programar, a la espera de definir su horario**. El catálogo conserva los identificadores remotos existentes, incluidos espacios, tildes y la variante `29 MAÑANAA`.
+Al comenzar el mes vuelve a usarse el día 1 como referencia. El catálogo mantiene 31 imágenes incluso en febrero: por ejemplo, el 28 de febrero usa la imagen 28 en la primera publicación y la 12 en la segunda. `extra` se publica una vez por día a las **15:00**, con la imagen que corresponde al día calendario y sin desplazamiento. En total se programan ocho historias diarias. El catálogo conserva los identificadores remotos existentes, incluidos espacios, tildes y la variante `29 MAÑANAA`.
 
 ## Desarrollo local en Windows
 

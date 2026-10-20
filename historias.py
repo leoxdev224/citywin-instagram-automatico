@@ -256,7 +256,7 @@ def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--env", type=Path, default=BASE / ".env")
     sub = parser.add_subparsers(dest="comando", required=True)
-    plan = sub.add_parser("plan", help="Muestra las siete historias de una fecha, sin publicar.")
+    plan = sub.add_parser("plan", help="Muestra las historias de una fecha, sin publicar.")
     plan.add_argument("--fecha", type=date.fromisoformat)
     ejecutar = sub.add_parser("ejecutar", help="Procesa horarios vencidos dentro de la ventana de recuperación.")
     modo = ejecutar.add_mutually_exclusive_group()

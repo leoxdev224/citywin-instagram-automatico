@@ -147,6 +147,36 @@ class PublicacionTests(unittest.TestCase):
 
 
 class ApiTests(unittest.TestCase):
+    def test_hosts_segun_tipo_de_login(self):
+        self.assertEqual(app.MetaAPI("123", "prueba", "v26.0").base, "https://graph.instagram.com/v26.0")
+        self.assertEqual(app.MetaAPI("123", "prueba", "v26.0", "facebook").base, "https://graph.facebook.com/v26.0")
+        with self.assertRaises(ValueError):
+            app.MetaAPI("123", "prueba", "v26.0", "otro")
+
+    def test_descubre_cuenta_sin_configurar_id(self):
+        api = app.MetaAPI("", "prueba", "v26.0")
+        api.pedir = Mock(return_value={"id": "999", "user_id": "123", "username": "citywin"})
+        self.assertEqual(api.identificar_cuenta(), {"id": "123", "username": "citywin"})
+        api.pedir.assert_called_once_with("GET", "me", params={"fields": "user_id,username"})
+        with self.assertRaises(ValueError):
+            api.crear("https://example.test/imagen.jpg")
+        with self.assertRaises(ValueError):
+            api.publicar("456")
+
+    def test_instagram_verifica_id_del_token(self):
+        api = app.MetaAPI("123", "prueba", "v26.0")
+        api.pedir = Mock(return_value={"user_id": "123", "username": "citywin"})
+        self.assertEqual(api.verificar_cuenta()["id"], "123")
+        api.pedir.return_value = {"user_id": "456", "username": "otra"}
+        with self.assertRaises(ValueError):
+            api.verificar_cuenta()
+
+    def test_facebook_conserva_verificacion_anterior(self):
+        api = app.MetaAPI("123", "prueba", "v26.0", "facebook")
+        api.pedir = Mock(return_value={"id": "123", "username": "citywin"})
+        self.assertEqual(api.verificar_cuenta()["id"], "123")
+        api.pedir.assert_called_once_with("GET", "123", params={"fields": "id,username"})
+
     def test_error_no_expone_token(self):
         api = app.MetaAPI("123", "TOKEN_PRIVADO", "v26.0")
         api.http = Mock()

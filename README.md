@@ -1,6 +1,6 @@
 # Citywin: historias automáticas de Instagram
 
-Aplicación Python 3.10+ para ejecutar en Ubuntu. Selecciona las imágenes ya subidas a Cloudinary y publica historias a través de la API de Meta con Facebook Login. No necesita tener encendida la PC local.
+Aplicación Python 3.10+ para ejecutar en Ubuntu. Selecciona las imágenes ya subidas a Cloudinary y publica historias a través de la API de Meta. Usa Instagram Login de forma predeterminada y admite Facebook Login como opción. No necesita tener encendida la PC local.
 
 ## Horarios configurados
 
@@ -33,22 +33,33 @@ Copy-Item .env.example .env
 
 ## Configuración de Meta
 
-Esta primera implementación usa **Instagram API con Facebook Login**, host `graph.facebook.com`. Requiere una cuenta Instagram de tipo Empresa vinculada a una página de Facebook y un token con permisos para publicar. El token de una integración con Instagram Login usa otro flujo y no debe mezclarse con este.
+La configuración de Citywin usa **Instagram API con Instagram Login**, host `graph.instagram.com`. En el panel de la app, abrir el caso de uso de Instagram y su configuración con inicio de sesión de Instagram. En **Permisos y funciones**, habilitar los permisos `instagram_business_basic` e `instagram_business_content_publish`. Después, en **Genera identificadores de acceso**, conectar la cuenta de Instagram y generar su token. La cuenta de prueba debe tener el rol correspondiente y aceptar la invitación que indique Meta. No se necesitan permisos de mensajes, comentarios ni webhooks para este publicador de historias.
+
+Estos permisos se solicitan en el flujo de autorización de Instagram. Los permisos `pages_show_list`, `instagram_basic` e `instagram_content_publish` pertenecen al flujo alternativo con Facebook Login.
 
 Completar `.env` con:
 
-- `META_ACCESS_TOKEN`: token válido para la página/cuenta de esta integración.
-- `INSTAGRAM_ACCOUNT_ID`: ID de Instagram, no el ID de la página de Facebook.
+- `META_LOGIN_MODE`: `instagram` para esta configuración.
+- `META_ACCESS_TOKEN`: token de la cuenta de Instagram generado por esta integración.
+- `INSTAGRAM_ACCOUNT_ID`: ID de la cuenta de Instagram. El identificador de la **aplicación** visible en el panel de Meta es otro valor y no se usa aquí.
 - `META_GRAPH_VERSION`: versión seleccionada y admitida en tu app de Meta, con formato `vN.0`.
 - `ACTIVAR_PUBLICACION`: dejar `false` mientras se revisa la configuración.
 
-La colección oficial de Meta documenta permisos como `instagram_basic`, `instagram_content_publish`, `pages_read_engagement` y `pages_show_list` para el flujo de descubrimiento de páginas. El tipo exacto de token, sus activos asignados, permisos y vencimiento deben verificarse en tu app antes de activar el proceso.
+Para obtener el ID de la cuenta, primero completar token, modo y versión en `.env`; el ID puede quedar vacío durante esta consulta de solo lectura:
+
+```powershell
+.\.venv\Scripts\python.exe historias.py identificar-cuenta
+```
+
+Copiar el valor `INSTAGRAM_ACCOUNT_ID=...` que devuelve el programa al `.env`. Consulta `/me?fields=user_id,username` con el token de Instagram. No muestra el token ni modifica el archivo automáticamente. Después verificar la coincidencia entre el token y el ID configurado:
 
 ```powershell
 .\.venv\Scripts\python.exe historias.py verificar-cuenta
 ```
 
 Esta consulta confirma que se puede leer la cuenta y muestra su usuario. No certifica por sí sola los permisos de publicación ni publica una historia de prueba. La validación real de publicación requiere una llamada de publicación y genera una historia visible.
+
+Como alternativa compatible, `META_LOGIN_MODE=facebook` usa `graph.facebook.com`: requiere el token y el ID del flujo con Facebook Login y una página vinculada. Con este modo, obtener el ID desde `instagram_business_account` de la página; `identificar-cuenta` corresponde exclusivamente a Instagram Login. Antes de activar cualquier modo, verificar permisos, activos asignados, tipo de cuenta admitido para historias y vencimiento del token en Meta.
 
 Las URLs del catálogo piden JPEG de calidad 85 a Cloudinary para entregar las imágenes en un formato adecuado para Meta; los originales PNG permanecen en Cloudinary. Son URLs públicas. Este proyecto no necesita las claves privadas de Cloudinary en la VPS.
 
@@ -93,6 +104,8 @@ git pull --ff-only
 sudo bash deploy/instalar.sh
 ```
 
+Si se actualiza desde la primera versión de Citywin, añadir `META_LOGIN_MODE=instagram` a `/opt/citywin-historias/.env` y usar el token y el ID de **Instagram Login**. La ausencia de `META_LOGIN_MODE` selecciona Instagram Login por defecto en la versión actual. Para conservar una integración anterior de Facebook Login hay que definir `META_LOGIN_MODE=facebook` explícitamente. No cambiar el modo de una integración activa sin comprobar su token e ID.
+
 El instalador pausa un timer previamente activo, espera la ejecución actual, instala el código y lo reanuda después de una actualización exitosa. Conserva `.env` y el registro de publicaciones. Si la actualización falla, el timer puede quedar detenido: revisar el error y repetir la instalación. No usar `git reset --hard` como procedimiento de actualización.
 
 ## Registro, reinicios y fallos
@@ -127,6 +140,8 @@ Este comando reconstruye las URLs a partir de los IDs deterministas del uploader
 ## Referencias
 
 - [Colección oficial de Meta: Instagram API con Facebook Login](https://www.postman.com/meta/instagram/folder/u4g5a2a/instagram-api-with-facebook-login)
+- [Colección oficial de Meta: Instagram Login](https://www.postman.com/meta/instagram/documentation/6yqw8pt/instagram-api?entity=request-23987686-af579d08-121e-4897-8f45-5fd41ace49df)
 - [Publicación de contenido en Instagram](https://developers.facebook.com/docs/instagram-platform/content-publishing/)
 - [SDK oficial de Meta: campos y endpoints de IGUser](https://github.com/facebook/facebook-python-business-sdk/blob/main/facebook_business/adobjects/iguser.py)
+- [SDK oficial de Meta: usuario de Instagram Login](https://github.com/facebook/facebook-python-business-sdk/blob/main/facebook_business/adobjects/iguserforigonlyapi.py)
 - [Formatos y conversión en Cloudinary](https://cloudinary.com/documentation/image_format_support)

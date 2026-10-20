@@ -132,12 +132,16 @@ class Registro:
 
 
 class MetaAPI:
-    def __init__(self, cuenta: str, token: str, version: str):
-        if not cuenta.isdigit() or not token or not re.fullmatch(r"v\d+\.\d+", version):
-            raise ValueError("Completá INSTAGRAM_ACCOUNT_ID numérico, META_ACCESS_TOKEN y META_GRAPH_VERSION (vN.0) en .env.")
+    def __init__(self, cuenta: str, token: str, version: str, modo: str = "instagram"):
+        if (cuenta and not cuenta.isdigit()) or not token or not re.fullmatch(r"v\d+\.\d+", version):
+            raise ValueError("Completá META_ACCESS_TOKEN y META_GRAPH_VERSION (vN.0). INSTAGRAM_ACCOUNT_ID, cuando se define, debe ser numérico.")
+        hosts = {"instagram": "graph.instagram.com", "facebook": "graph.facebook.com"}
+        if modo not in hosts:
+            raise ValueError("META_LOGIN_MODE debe ser instagram o facebook.")
+        self.modo = modo
         self.cuenta = cuenta
         self.token = token
-        self.base = f"https://graph.facebook.com/{version}"
+        self.base = f"https://{hosts[modo]}/{version}"
         self.http = requests.Session()
         self.http.headers.update({"Authorization": f"Bearer {token}"})
 
@@ -157,13 +161,26 @@ class MetaAPI:
             raise RuntimeError(f"Meta HTTP {respuesta.status_code}, código {error.get('code', '?')}: {mensaje}")
         return cuerpo
 
+    def identificar_cuenta(self) -> dict:
+        if self.modo != "instagram":
+            raise ValueError("identificar-cuenta utiliza Instagram Login. Con Facebook Login, obtener el ID de la cuenta mediante la página vinculada.")
+        cuenta = self.pedir("GET", "me", params={"fields": "user_id,username"})
+        identificador = str(cuenta.get("user_id") or cuenta.get("id") or "")
+        if not identificador.isdigit() or not cuenta.get("username"):
+            raise ValueError("Meta no devolvió un ID y usuario de Instagram válidos.")
+        return {"id": identificador, "username": cuenta["username"]}
+
     def verificar_cuenta(self) -> dict:
-        cuenta = self.pedir("GET", self.cuenta, params={"fields": "id,username"})
-        if cuenta.get("id") != self.cuenta or not cuenta.get("username"):
+        if not self.cuenta:
+            raise ValueError("Completá INSTAGRAM_ACCOUNT_ID. Con Instagram Login, usar primero identificar-cuenta.")
+        cuenta = self.identificar_cuenta() if self.modo == "instagram" else self.pedir("GET", self.cuenta, params={"fields": "id,username"})
+        if str(cuenta.get("id", "")) != self.cuenta or not cuenta.get("username"):
             raise ValueError("El ID debe corresponder a una cuenta de Instagram accesible con este token.")
         return cuenta
 
     def crear(self, url: str) -> str:
+        if not self.cuenta:
+            raise ValueError("Completá INSTAGRAM_ACCOUNT_ID antes de crear una historia.")
         respuesta = self.pedir("POST", f"{self.cuenta}/media", data={"media_type": "STORIES", "image_url": url})
         return str(respuesta["id"])
 
@@ -171,6 +188,8 @@ class MetaAPI:
         return self.pedir("GET", contenedor, params={"fields": "status_code"})["status_code"]
 
     def publicar(self, contenedor: str) -> str:
+        if not self.cuenta:
+            raise ValueError("Completá INSTAGRAM_ACCOUNT_ID antes de publicar.")
         return str(self.pedir("POST", f"{self.cuenta}/media_publish", data={"creation_id": contenedor})["id"])
 
 
@@ -218,7 +237,10 @@ def procesar(trabajo: Trabajo, registro: Registro, api: MetaAPI) -> str:
 
 
 def crear_api() -> MetaAPI:
-    return MetaAPI(*(os.getenv(nombre, "").strip() for nombre in ("INSTAGRAM_ACCOUNT_ID", "META_ACCESS_TOKEN", "META_GRAPH_VERSION")))
+    return MetaAPI(
+        *(os.getenv(nombre, "").strip() for nombre in ("INSTAGRAM_ACCOUNT_ID", "META_ACCESS_TOKEN", "META_GRAPH_VERSION")),
+        modo=os.getenv("META_LOGIN_MODE", "instagram").strip().lower(),
+    )
 
 
 def main(argv=None) -> int:
@@ -236,6 +258,7 @@ def main(argv=None) -> int:
     modo.add_argument("--publicar", action="store_true")
     ejecutar.add_argument("--ahora", help="Fecha/hora ISO para pruebas; permitido solo en simulación.")
     sub.add_parser("verificar-cuenta", help="Consulta la cuenta en Meta; no publica contenido.")
+    sub.add_parser("identificar-cuenta", help="Obtiene el ID de Instagram del token de Instagram Login, sin publicar.")
     sub.add_parser("estado", help="Muestra el registro local de publicaciones.")
     args = parser.parse_args(argv)
     try:
@@ -249,6 +272,11 @@ def main(argv=None) -> int:
         if args.comando == "plan":
             for trabajo in plan_del_dia(args.fecha or ahora.date(), horarios, catalogo):
                 print(f"{trabajo.instante.isoformat()} | {trabajo.slot} | {trabajo.archivo}\n  {trabajo.url}")
+            return 0
+        if args.comando == "identificar-cuenta":
+            cuenta = crear_api().identificar_cuenta()
+            print(f"Cuenta: @{cuenta['username']}")
+            print(f"INSTAGRAM_ACCOUNT_ID={cuenta['id']}")
             return 0
         if args.comando == "verificar-cuenta":
             cuenta = crear_api().verificar_cuenta()
